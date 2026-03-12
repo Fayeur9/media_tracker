@@ -1,0 +1,12 @@
+{
+  "name": "media-tracker",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "clear && node scripts/banner.js && concurrently --prefix \"│\" --prefix-colors \"cyan,magenta\" \".venv/bin/python -m api.run\" \"npm run dev --prefix frontend\"",
+    "install:all": "clear && npm install && npm install --prefix frontend && .venv/bin/pip install -r requirements.txt && npm audit fix && npm audit fix --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

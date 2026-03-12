@@ -1,0 +1,11 @@
+peewee
+pymysql
+pytest
+python-dotenv
+flask
+flask-cors
+pyjwt
+requests
+bcrypt>=4.1,<5
+flask-limiter>=3.5,<4
+flask-compress>=1.14,<2
